@@ -1,0 +1,1 @@
+copied and modified from [bwmarrin/snowflake](https://github.com/bwmarrin/snowflake)
